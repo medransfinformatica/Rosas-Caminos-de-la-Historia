@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rosas: Caminos de la Historia</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+  <header class="top">
+    <div><span class="eyebrow">VIDEOJUEGO EDUCATIVO · ARGENTINA SIGLO XIX</span><h1>Rosas: Caminos de la Historia</h1><p>Explorá, aprendé y reconstruí una época decisiva.</p></div>
+    <div class="hud"><span id="levelName">Nivel 1</span><span>◆ <b id="score">0</b></span><span>Vidas: <b id="lives">3</b></span></div>
+  </header>
+  <section class="game-wrap">
+    <canvas id="game" width="960" height="540" aria-label="Juego de plataformas pixel art"></canvas>
+    <div class="tools"><button id="pauseBtn" aria-label="Pausa">❚❚</button><button id="fullBtn" aria-label="Pantalla completa">⛶</button></div>
+    <div class="touch">
+      <div class="zona" id="zona"><div class="stick" id="stick"><i>◀</i><b id="knob"></b><i>▶</i></div></div>
+      <div class="acts"><button data-k="e" id="interactBtn">Hablar</button><button data-k="f" id="fireBtn">Disparo</button><button data-k="x" id="hitBtn">Golpe</button><button data-k=" " id="jumpBtn">SALTO</button></div>
+    </div>
+    <div class="overlay" id="intro">
+      <div class="panel">
+        <img src="img/retrato.png" alt="Juan Manuel de Rosas" width="90">
+        <span class="stamp">HISTORIA EN 12 NIVELES</span>
+        <h2>Una aventura por la Argentina del siglo XIX</h2>
+        <p>Guiá a Juan Manuel de Rosas por escenarios históricos. Esquivá enemigos o saltales encima, reuní documentos, hablá con personajes y respondé preguntas para abrir el camino.</p>
+        <p class="small">Controles: ← → o A/D para moverte · Z / Espacio / ↑ para saltar · X para golpear · F para disparar · Shift para correr · P pausa · E para interactuar. En el celular usá los botones en pantalla</p>
+        <button id="startBtn">Comenzar aventura</button>
+      </div>
+    </div>
+    <div class="overlay hidden" id="quiz">
+      <div class="panel quiz-panel">
+        <span class="stamp">DESAFÍO HISTÓRICO</span><h2 id="quizTitle">Pregunta</h2><p id="quizText"></p>
+        <div id="answers" class="answers"></div><p id="feedback" class="feedback"></p>
+        <button id="continueBtn" class="hidden">Continuar</button>
+      </div>
+    </div>
+    <div class="overlay hidden" id="finish">
+      <div class="panel">
+        <span class="stamp">¡RECORRIDO COMPLETADO!</span><h2>La historia se construye con preguntas</h2>
+        <p>Terminaste los doce capítulos. Revisá el archivo histórico y conversá sobre las distintas interpretaciones del período.</p>
+        <p id="finalScore"></p><button id="restartBtn">Volver a jugar</button>
+      </div>
+    </div>
+  </section>
+  <section class="below">
+    <div class="legend"><span>● Documento histórico</span><span>✦ Personaje para conversar</span><span>⚔ Enemigo: saltale encima</span></div>
+    <aside class="fact"><b>Archivo de época</b><p id="factText">Cada nivel presenta un tema para investigar. El juego simplifica la navegación, no la complejidad histórica.</p></aside>
+  </section>
+  <footer>Material educativo · Los acontecimientos se presentan como punto de partida para el análisis y el debate.</footer>
+</main>
+<script src="game.js"></script>
+<script src="movil.js"></script>
+</body>
+</html>

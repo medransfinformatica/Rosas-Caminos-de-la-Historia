@@ -1,0 +1,21 @@
+ROSAS: CAMINOS DE LA HISTORIA
+=============================
+Juego educativo en HTML5, CSS y JavaScript.
+
+CÓMO JUGAR
+1. Descomprimí el ZIP.
+2. Abrí index.html con Chrome, Firefox o Edge.
+3. En PC: flechas o A/D para moverte; Espacio, W o flecha arriba para saltar; E para interactuar, F o J para disparar.
+4. En celular: usá los botones táctiles que aparecen debajo del juego.
+
+CONTENIDO
+- 12 niveles temáticos desde 1829 hasta el exilio.
+- Enemigos (soldados, perros y aves): se vencen saltando encima.
+- Plataformas, documentos coleccionables, personajes guía y preguntas.
+- Puntaje, vidas, avance entre niveles y controles táctiles.
+- Diseño pixel art dibujado en canvas, sin imágenes externas necesarias.
+
+NOTA DIDÁCTICA
+El juego es una primera versión funcional para usar como disparador. Los contenidos son sintéticos y deben acompañarse con fuentes, mapas, documentos y debate en clase. Se evita presentar el período como una historia de héroes y villanos: se propone analizar conflictos, actores y perspectivas.
+
+Controles nuevos: Z saltar, X golpear, F disparar, Shift correr, P pausa. Los gráficos están en la carpeta img.
